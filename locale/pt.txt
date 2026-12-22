@@ -1,0 +1,95 @@
+#: locale=pt
+
+## Media
+
+### Audio
+audiores_Fenix.url = media/audio_Fenix_pt.mp3
+
+### Audio Subtitles
+
+### Title
+panorama_97077234_9DFD_B735_41D5_97064F008942.label = Acesso ao Training Center
+panorama_9704FEB2_9DFA_CFCD_41A1_E221A7D7189A.label = Acesso ao salão de treino
+panorama_9707F106_9DFD_72D4_41C9_8D8E6C8C91F5.label = Cardio junto ao jardim
+panorama_970740B8_9DFD_533D_41D7_369F25BFAB9D.label = Cardio · corredor das esteiras
+panorama_97070B36_9DFA_B534_41E2_B698225F0FAC.label = Cardio · esteiras
+panorama_9707E15C_9DFD_5575_41D4_6380911230A0.label = Cardio · esteiras do fundo
+panorama_97058C4E_9DFB_5354_41C0_94FD0FF645FC.label = Entrada da recepção
+panorama_9705B69F_9DFB_5FF4_41B8_3AF8DEEDD842.label = Estacionamento de motos
+panorama_9704B2C5_9DFA_D754_41D7_C157E8197AF0.label = Fachada
+panorama_97045CF1_9DFA_B34F_41BE_FD1DD2FD47BF.label = Jardim de entrada
+panorama_970451E8_9DFA_B55C_41C8_8F12EAAA1168.label = Lanchonete
+panorama_9704989F_9DFA_D3F3_41A8_0517468972EB.label = Lounge e bilhar
+panorama_9704AE22_9DFA_CECC_41D2_8C3AAA84B568.label = Lounge e convivência
+panorama_9707DBF6_9DFD_7535_41D1_0928B7074B82.label = Musculação junto à recepção
+panorama_97076014_9DFA_B2F5_41D1_339843A63B96.label = Musculação · corredor central
+panorama_97073B8E_9DFD_55D5_41E0_B6B03922E521.label = Musculação · pesos livres
+panorama_970745AE_9DFA_BDD4_41CE_6AFFB9232E3E.label = Musculação · salão principal
+panorama_97070604_9DFD_5ED5_41E1_EB4824A78108.label = Musculação · setor de pernas
+panorama_96F8C0E3_9DFB_534C_41E2_94830209EEA1.label = Quadra de areia
+panorama_9707F68E_9DFD_7FD5_41BF_FC1CFD4DB3A9.label = Recepção
+panorama_9704E908_9DFA_F2DD_418D_3BD6A278CD9C.label = Sala de aulas coletivas
+panorama_97049771_9DFA_BD4F_41D3_9B8DE881948E.label = Sala de spinning
+panorama_970682D5_9DFD_D777_41B9_E214C6E6DF3C.label = Sanitário · bancada e cabines
+panorama_970483AB_9DFA_F5DC_41C6_B72025ED1961.label = Sanitário · bancada e mictórios
+panorama_9706CD5C_9DFD_CD74_41D4_3B9C7D028007.label = Training Center · bancos
+panorama_970687B2_9DFD_BDCC_41A2_71B4D4E62FBA.label = Training Center · força
+panorama_9707CC09_9DFD_52DF_41DD_0AD57E60DD6B.label = Training Center · halteres
+panorama_9707349F_9DFA_D3F4_4176_1742FECE81B9.label = Treino · aparelhos de força
+panorama_9707A6B3_9DFD_5F33_41A3_6413195A3CB0.label = Treino · corredor do espelho
+panorama_9704DA6A_9DFA_D75D_41C9_E67D0D926F06.label = Treino · estações de cabos
+panorama_96B728BD_9DFB_7337_41D4_1AAEFA1001ED.label = Vista aérea
+
+## Skin
+
+### Tooltip
+Container_Fenix_Menus.toolTip = Ambientes
+IconButton_Fenix_menu.toolTip = Ambientes
+Container_Fenix_Menus_mobile.toolTip = Ambientes
+IconButton_Fenix_menu_mobile.toolTip = Ambientes
+IconButton_Fenix_som.toolTip = Ativar ou silenciar o som
+IconButton_Fenix_som_mobile.toolTip = Ativar ou silenciar o som
+IconButton_Fenix_secao_6.toolTip = Aulas coletivas
+IconButton_Fenix_secao_6_mobile.toolTip = Aulas coletivas
+IconButton_Fenix_marca_mobile.toolTip = CT Fênix
+IconButton_Fenix_marca.toolTip = CT Fênix
+IconButton_Fenix_secao_4.toolTip = Cardio
+IconButton_Fenix_secao_4_mobile.toolTip = Cardio
+IconButton_Fenix_secao_1_mobile.toolTip = Fachada
+IconButton_Fenix_secao_1.toolTip = Fachada
+IconButton_Fenix_fechar_album.toolTip = Fechar álbum
+IconButton_Fenix_fechar_album_mobile.toolTip = Fechar álbum
+IconButton_Fenix_giro_mobile.toolTip = Giroscópio
+IconButton_Fenix_giro.toolTip = Giroscópio
+IconButton_Fenix_secao_9.toolTip = Lanchonete
+IconButton_Fenix_secao_9_mobile.toolTip = Lanchonete
+IconButton_Fenix_secao_8_mobile.toolTip = Lounge
+IconButton_Fenix_secao_8.toolTip = Lounge
+IconButton_Fenix_secao_3.toolTip = Musculação
+IconButton_Fenix_secao_3_mobile.toolTip = Musculação
+IconButton_Fenix_abrir_album.toolTip = Panoramas
+IconButton_Fenix_abrir_album_mobile.toolTip = Panoramas
+IconButton_Fenix_secao_7.toolTip = Quadra de areia
+IconButton_Fenix_secao_7_mobile.toolTip = Quadra de areia
+IconButton_Fenix_secao_2_mobile.toolTip = Recepção
+IconButton_Fenix_secao_2.toolTip = Recepção
+IconButton_Fenix_secao_5.toolTip = Spinning
+IconButton_Fenix_secao_5_mobile.toolTip = Spinning
+IconButton_Fenix_ampliar.toolTip = Tela cheia
+IconButton_Fenix_ampliar_mobile.toolTip = Tela cheia
+ThumbnailGrid_Fenix.toolTip = Todas as vistas
+ThumbnailGrid_Fenix_mobile.toolTip = Todas as vistas
+IconButton_Fenix_secao_10.toolTip = Training Center
+IconButton_Fenix_secao_10_mobile.toolTip = Training Center
+IconButton_Fenix_secao_0.toolTip = Vista aérea
+IconButton_Fenix_secao_0_mobile.toolTip = Vista aérea
+Container_Fenix_Album_mobile.toolTip = Álbum de panoramas
+Container_Fenix_Album.toolTip = Álbum de panoramas
+
+## Tour
+
+### Description
+tour.description = Av. Mons. Antônio do Nascimento Castro, 281 · Vila São José · Taubaté — SP
+
+### Title
+tour.name = CT Fênix Taubaté — Tour Virtual 360°
